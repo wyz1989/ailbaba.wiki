@@ -19,7 +19,7 @@ xx公司对话系统NLU算法主要分为离线和在线两部分。离线部分
 > - 实体特征：听_per per_的 听_singer singer_的 song_听
 - 模板匹配和slot抽取
 > 通过领域模板对意图进行识别和slot（词槽）抽取， 如下图所示为: calendar（日历领域）模板的格式,
-
+![日历模板定义](https://github.com/wyz1989/ailbaba/blob/master/image/calendar.png)
 
 ## 离线部分
 离线部分由离线计算平台完成， 主要工作包括：分类模型训练、pattern模板抽取工作。
@@ -32,6 +32,8 @@ xx公司对话系统NLU算法主要分为离线和在线两部分。离线部分
 > - model_traing插件的主要功能根据特征生成模型;
 > - finalizer主要功能是将模型数据写入盘古，并通知cc和apphub-server;
 > - checkpoint插件主要功能是更新swift的消息读取进度点，避免swift中的消息的重复读取。
+![模型训练离线流程](https://github.com/wyz1989/ailbaba/blob/master/image/train.png)
 
 - 模板抽取
 > 模板抽取流程如下图所示：
+![模板抽取离线流程](https://github.com/wyz1989/ailbaba/blob/master/image/template.png)
